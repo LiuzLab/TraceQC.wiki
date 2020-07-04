@@ -25,7 +25,7 @@ Plot construct
 plot_construct(example_obj)
 ```
 
-![](Basic-Usage_files/figure-markdown_github/construct-1.png)
+![](wiki/Basic-Usage_files/construct-1.png)
 
 FastQC
 ------

@@ -36,7 +36,7 @@ FastQC
 qc_plot(example_obj$qc, "Per base sequence quality")
 ```
 
-![](Basic-Usage_files/figure-markdown_github/unnamed-chunk-3-1.png)
+![](wiki/Basic-Usage_files/unnamed-chunk-3-1.png)
 
 ### Per sequence quality
 

@@ -25,7 +25,7 @@ Plot construct
 plot_construct(example_obj)
 ```
 
-![](https://github.com/LiuzLab/TraceQC/blob/master/construct-1.png)
+![](https://raw.githubusercontent.com/LiuzLab/TraceQC/master/wiki/Basic-Usage_files/construct-1.png)
 
 FastQC
 ------

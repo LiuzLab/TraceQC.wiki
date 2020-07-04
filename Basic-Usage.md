@@ -36,7 +36,7 @@ FastQC
 qc_plot(example_obj$qc, "Per base sequence quality")
 ```
 
-![](wiki/Basic-Usage_files/unnamed-chunk-3-1.png)
+![](https://raw.githubusercontent.com/LiuzLab/TraceQC/master/wiki/Basic-Usage_files/unnamed-chunk-3-1.png)
 
 ### Per sequence quality
 
@@ -44,7 +44,7 @@ qc_plot(example_obj$qc, "Per base sequence quality")
 qc_plot(example_obj$qc, "Per sequence quality scores")
 ```
 
-![](Basic-Usage_files/figure-markdown_github/unnamed-chunk-4-1.png)
+![](https://raw.githubusercontent.com/LiuzLab/TraceQC/master/wiki/Basic-Usage_files/unnamed-chunk-4-1.png)
 
 ### Sequence length distribution
 
@@ -52,7 +52,7 @@ qc_plot(example_obj$qc, "Per sequence quality scores")
 qc_plot(example_obj$qc, "Per base N content")
 ```
 
-![](Basic-Usage_files/figure-markdown_github/unnamed-chunk-5-1.png)
+![](https://raw.githubusercontent.com/LiuzLab/TraceQC/master/wiki/Basic-Usage_files/unnamed-chunk-5-1.png)
 
 Score distribution
 ------------------
@@ -61,7 +61,7 @@ Score distribution
 plot_score_distribution(example_obj)
 ```
 
-![](Basic-Usage_files/figure-markdown_github/score-1.png)
+![](https://raw.githubusercontent.com/LiuzLab/TraceQC/master/wiki/Basic-Usage_files/score-1.png)
 
 Lorenz curve
 ------------
@@ -71,7 +71,7 @@ lorenz_curve(example_obj)
 #> Warning: Removed 5 row(s) containing missing values (geom_path).
 ```
 
-![](Basic-Usage_files/figure-markdown_github/lorenz-1.png)
+![](https://raw.githubusercontent.com/LiuzLab/TraceQC/master/wiki/Basic-Usage_files/lorenz-1.png)
 
 Number of mutations per barcode
 -------------------------------
@@ -80,7 +80,7 @@ Number of mutations per barcode
 num_mutation_histogram(example_obj)
 ```
 
-![](Basic-Usage_files/figure-markdown_github/unnamed-chunk-6-1.png)
+![](https://raw.githubusercontent.com/LiuzLab/TraceQC/master/wiki/Basic-Usage_files/unnamed-chunk-6-1.png)
 
 Mutation types
 --------------
@@ -89,7 +89,7 @@ Mutation types
 mutation_type(example_obj)
 ```
 
-![](Basic-Usage_files/figure-markdown_github/unnamed-chunk-7-1.png)
+![](https://raw.githubusercontent.com/LiuzLab/TraceQC/master/wiki/Basic-Usage_files/unnamed-chunk-7-1.png)
 
 Mutation Hotspot
 ----------------
@@ -100,7 +100,7 @@ Mutation Hotspot
 plot_deletion_hotspot(example_obj)
 ```
 
-![](Basic-Usage_files/figure-markdown_github/unnamed-chunk-8-1.png)
+![](https://raw.githubusercontent.com/LiuzLab/TraceQC/master/wiki/Basic-Usage_files/unnamed-chunk-8-1.png)
 
 ### Insertions
 
@@ -108,7 +108,7 @@ plot_deletion_hotspot(example_obj)
 plot_insertion_hotspot(example_obj)
 ```
 
-![](Basic-Usage_files/figure-markdown_github/unnamed-chunk-9-1.png)
+![](https://raw.githubusercontent.com/LiuzLab/TraceQC/master/wiki/Basic-Usage_files/unnamed-chunk-9-1.png)
 
 ### Mutations
 
@@ -116,4 +116,4 @@ plot_insertion_hotspot(example_obj)
 plot_point_mutation_hotspot(example_obj)
 ```
 
-![](Basic-Usage_files/figure-markdown_github/unnamed-chunk-10-1.png)
+![](https://raw.githubusercontent.com/LiuzLab/TraceQC/master/wiki/Basic-Usage_files/unnamed-chunk-10-1.png)

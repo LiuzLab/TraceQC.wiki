@@ -37,4 +37,4 @@ ggtree(treePars) +
 #> Call `lifecycle::last_warnings()` to see where this warning was generated.
 ```
 
-![](TraceQC-Application_files/figure-markdown_github/unnamed-chunk-3-1.png)
+![](https://github.com/LiuzLab/TraceQC/raw/master/wiki/TraceQC-Application_files/unnamed-chunk-3-1.png)
